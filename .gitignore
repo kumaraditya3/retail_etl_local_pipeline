@@ -1,0 +1,16 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+venv/
+
+# Environment files (Secrets)
+configs/.env.dev
+configs/.env.test
+.env
+
+# Spark and IDE metadata
+.idea/
+.vscode/
+spark-warehouse/
